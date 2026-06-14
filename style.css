@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.tab {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background: #f4f4f4;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #ff1e00;
+    color: white;
+}
+
+.content {
+    display: none;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.content.active {
+    display: block;
+}
+
+.form-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+label {
+    width: 80px;   /* makes labels line up */
+}
+
+input {
+    flex: 0.5;       /* input takes remaining space */
+}
+
+select {
+    flex: 0.5;       /* select takes remaining space */
+}
+
+#message {
+    width: 400px;
+    height: 80px;
+}
